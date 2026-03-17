@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- Статический фрагмент -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Статический фрагмент"
+        android:textSize="18sp"
+        android:layout_marginTop="8dp"/>
+
+    <fragment
+        android:id="@+id/staticFragment"
+        android:name="com.example.pr2_2.FirstFragment"
+        android:layout_width="match_parent"
+        android:layout_height="150dp"
+        android:layout_marginTop="8dp"/>
+
+    <!-- FragmentContainerView -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="FragmentContainerView"
+        android:textSize="18sp"
+        android:layout_marginTop="16dp"/>
+
+    <androidx.fragment.app.FragmentContainerView
+        android:id="@+id/fragmentContainer"
+        android:layout_width="match_parent"
+        android:layout_height="150dp"
+        android:layout_marginTop="8dp"
+        android:name="com.example.pr2_2.SecondFragment"/>
+
+    <!-- Динамический фрагмент -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Динамический фрагмент"
+        android:textSize="18sp"
+        android:layout_marginTop="16dp"/>
+
+    <FrameLayout
+        android:id="@+id/dynamicContainer"
+        android:layout_width="match_parent"
+        android:layout_height="150dp"
+        android:layout_marginTop="8dp"/>
+
+    <!-- Кнопка для смены динамического фрагмента -->
+    <Button
+        android:id="@+id/btnChange"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Сменить фрагмент"
+        android:layout_marginTop="16dp"
+        android:layout_gravity="center_horizontal"/>
+
+</LinearLayout>
